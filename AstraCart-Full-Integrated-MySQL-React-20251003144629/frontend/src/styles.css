@@ -1,0 +1,19 @@
+*{box-sizing:border-box;font-family:Inter,Arial,Helvetica,sans-serif}
+body{margin:0;background:#f5f7fb;color:#1f2937}
+.app{max-width:1000px;margin:24px auto;padding:16px;background:white;border-radius:12px;box-shadow:0 6px 24px rgba(15,23,42,0.08)}
+.header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.header h1{margin:0;color:#111827}
+.logout{background:#ef4444;color:white;border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+.footer{text-align:center;margin-top:20px;color:#6b7280}
+
+/* forms */
+.form{max-width:420px;margin:20px auto;padding:20px;background:#fbfdff;border-radius:10px;border:1px solid #eef2ff}
+.form input{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6e9ef}
+.form button{width:100%;padding:10px;margin-top:10px;border-radius:8px;border:none;background:#2563eb;color:white}
+
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-top:20px}
+.card{background:white;border-radius:12px;padding:12px;border:1px solid #eef2ff;box-shadow:0 6px 18px rgba(2,6,23,0.03)}
+.card img{width:100%;border-radius:8px}
+.card h3{margin:8px 0 4px}
+.card p{margin:0;color:#374151}
